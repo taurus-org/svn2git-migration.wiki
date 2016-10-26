@@ -1,5 +1,8 @@
-# These are some notes for the migration of Taurus from Sf.net to github.com
+# Steps for migrating
 
+These are some notes for the migration of Taurus from Sf.net to github.com
+
+## General
 - create taurus-org organization
 - export sf project (everything, including attachments). (From SF admin interface)
 - create taurus repo and push master, develop and support-3.x branches
