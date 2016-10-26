@@ -21,4 +21,5 @@ These are some notes for the migration of Taurus from Sf.net to github.com
   - invite sf-migrator-bot to be a member of taurus-org (and accept invitation)
   - add sf-migrator-bot as a collaborator (with admin rights) to the taurus repo
   - create a token for "repo_access" for the sf-migrator-bot account (while logged in as the bot, go to https://github.com/settings/tokens)
+- create the collaborators.json file with: `curl -H "Authorization: token THE_TOKEN_GOES_HERE" https://api.github.com/repos/taurus-org/taurus/collaborators > collaborators.json`
 
